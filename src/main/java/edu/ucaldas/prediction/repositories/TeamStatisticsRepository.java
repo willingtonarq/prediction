@@ -12,6 +12,4 @@ public interface TeamStatisticsRepository
         extends JpaRepository<TeamStatistics, Long> {
 
     Optional<TeamStatistics> findByTeam(Team team);
-
-    TeamStatistics findByTeamOnly(Team team);
 }

@@ -72,10 +72,7 @@ public class StatisticsService {
                         ? (double) goalsFor / matchesPlayed
                         : 0;
 
-        TeamStatistics statistics = statisticsRepository.findByTeamOnly(team);
-        if(statistics == null) {
-            statistics = new TeamStatistics();
-        }
+        TeamStatistics statistics = new TeamStatistics();
 
         statistics.setTeam(team);
         statistics.setMatchesPlayed(matchesPlayed);
